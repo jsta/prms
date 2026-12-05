@@ -1,1 +1,1 @@
-moved to: https://codeberg.org/limnopedia/prsm
+moved to: https://codeberg.org/limnopedia/prms
